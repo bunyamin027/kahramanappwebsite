@@ -13,7 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  const routes = ['', '/link-in-bio', '/privacy', '/terms'].map((route) => ({
+  const routes = ['', '/link-in-bio', '/privacy', '/terms', '/hesap-silme'].map((route) => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
