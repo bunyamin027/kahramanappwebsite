@@ -144,7 +144,7 @@ export default function HesapSilme() {
           <Bolum baslik="Saklanan veriler">
             <p>
               Uygulamadan satın alma yaptıysanız mağazanın işlem numarası, satın alma tarihi ve
-              hakkın kullanım durumu saklanır. Bu kayıt adınızla, e-postanızla veya projenizle
+              hakkın kullanım durumu 30 gün saklanır. Bu kayıt adınızla, e-postanızla veya projenizle
               ilişkilendirilmez; aynı satın almanın ikinci kez kullanılmasını önler.
             </p>
             <p style={{ marginTop: "8px" }}>
