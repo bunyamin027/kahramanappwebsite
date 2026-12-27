@@ -1,0 +1,492 @@
+/* Uygulamanın "Dosya" görünümü: lacivert mavi zemin, sekmeli kâğıtlar, sarı işaret kalemi.
+   Sitenin açık/koyu teması bu sayfaları değiştirmez. */
+.sayfa {
+  --zemin: #2233cb;
+  --murekkep: #0c1238;
+  --soluk: #4b5596;
+  --cizgi: #c3cbf6;
+  --kutu: #e4e8fd;
+  --sari: #f6f04a;
+  --kenar: clamp(20px, 5vw, 72px);
+  min-height: 100vh;
+  padding-top: 104px;
+  overflow-x: clip;
+  background: var(--zemin);
+  color: #fff;
+  font-family: var(--font-archivo), sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.sayfa h1,
+.sayfa h2,
+.sayfa h3 {
+  font-family: inherit;
+  font-stretch: 118%;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.sayfa a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.sayfa a:focus-visible {
+  outline: 3px solid var(--sari);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.acikZemin a:focus-visible {
+  outline-color: var(--zemin);
+}
+
+.ustSerit {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 16px var(--kenar);
+  font-weight: 600;
+}
+
+.marka {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.marka img {
+  border-radius: 10px;
+}
+
+/* Giriş */
+.giris {
+  position: relative;
+  display: grid;
+  align-items: center;
+  max-width: 1280px;
+  min-height: min(620px, 78vh);
+  margin: 0 auto;
+  padding: 24px var(--kenar) 120px;
+}
+
+.girisYazi {
+  position: relative;
+  z-index: 1;
+  max-width: 500px;
+}
+
+.giris h1 {
+  font-size: clamp(2.5rem, 5.4vw, 4.25rem);
+}
+
+.giris mark {
+  display: inline-block;
+  padding: 0 0.16em 0.06em;
+  border-radius: 0.1em;
+  background: var(--sari);
+  color: var(--murekkep);
+}
+
+.girisYazi p {
+  max-width: 42ch;
+  margin-top: 24px;
+  font-size: 1.1875rem;
+}
+
+.girisYazi .durum {
+  font-weight: 700;
+}
+
+.kapak {
+  position: absolute;
+  top: 0;
+  right: max(-120px, calc((1280px - 100vw) / 2));
+  width: min(62vw, 860px);
+  height: auto;
+  mask-image:
+    linear-gradient(to right, transparent, #000 14%, #000 90%, transparent),
+    linear-gradient(to bottom, transparent, #000 12%, #000 74%, transparent);
+  mask-composite: intersect;
+}
+
+/* Sekmeli dosya */
+.bolum {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--kenar) 96px;
+}
+
+.bolum h2 {
+  font-size: clamp(1.75rem, 3.4vw, 2.5rem);
+}
+
+.altBaslik {
+  max-width: 60ch;
+  margin: 12px 0 40px;
+}
+
+.dosya {
+  list-style: none;
+}
+
+/* Sekme önceki kâğıdın üstüne biner, kâğıtlar arasında boşluk kalmaz. */
+.yaprak {
+  --sekme-boyu: 46px;
+  --kagit: #fff;
+  --yazi: var(--murekkep);
+  position: relative;
+  color: var(--yazi);
+}
+
+.yaprak + .yaprak {
+  margin-top: calc(-1 * var(--sekme-boyu));
+}
+
+.koyu {
+  --kagit: var(--murekkep);
+  --yazi: #fff;
+}
+
+.sekme {
+  display: inline-block;
+  min-width: 118px;
+  height: var(--sekme-boyu);
+  vertical-align: top;
+  margin-left: calc((var(--sira) - 1) * 19%);
+  padding: 9px 18px;
+  border-radius: 10px 10px 0 0;
+  background: var(--kagit);
+  font-weight: 700;
+  text-align: center;
+}
+
+.yaprak[data-sira="1"] { --sira: 1; }
+.yaprak[data-sira="2"] { --sira: 2; }
+.yaprak[data-sira="3"] { --sira: 3; --kagit: #dfe4ff; }
+.yaprak[data-sira="4"] { --sira: 4; }
+.yaprak[data-sira="5"] { --sira: 5; --kagit: var(--sari); }
+
+.kagit {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 32px 56px;
+  align-items: center;
+  padding: clamp(24px, 4vw, 44px) clamp(20px, 4vw, 44px) clamp(76px, 8vw, 92px);
+  border-radius: 6px 6px 0 0;
+  background: var(--kagit);
+}
+
+.yaprak:last-child .kagit {
+  padding-bottom: clamp(24px, 4vw, 44px);
+  border-radius: 6px;
+}
+
+.kagit h3 {
+  font-size: clamp(1.375rem, 2.4vw, 1.75rem);
+}
+
+.kagit h3 + p {
+  max-width: 44ch;
+  margin-top: 12px;
+}
+
+.soru {
+  font-weight: 700;
+}
+
+.cevap {
+  margin-top: 8px;
+  padding: 16px 20px;
+  border-left: 4px solid var(--zemin);
+  background: var(--kutu);
+}
+
+.grafik {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 1.4fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.grafik svg {
+  width: 100%;
+}
+
+.halka {
+  fill: none;
+  stroke: #46518f;
+}
+
+.yonle {
+  fill: var(--sari);
+}
+
+.bugun {
+  fill: #8696f4;
+  stroke: var(--murekkep);
+  stroke-width: 2;
+}
+
+.grafik table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.grafik th {
+  font-weight: 500;
+  text-align: left;
+}
+
+.grafik thead th {
+  padding-bottom: 6px;
+  color: #c3cbf6;
+}
+
+.grafik :is(td, thead th:not(:first-child)) {
+  text-align: right;
+}
+
+.grafik tbody :is(td, th) {
+  padding-block: 5px;
+  border-top: 1px solid #2a3473;
+}
+
+.grafik :is(td, thead th:not(:first-child)) {
+  padding-left: 14px;
+  white-space: nowrap;
+}
+
+.grafik td {
+  font-weight: 700;
+}
+
+.bugunIsareti,
+.yonleIsareti {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+  background: #8696f4;
+}
+
+.yonleIsareti {
+  background: var(--sari);
+}
+
+.yonler {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+}
+
+.yonler li {
+  padding: 12px 16px;
+  border: 1.5px solid #8696f4;
+  border-radius: 6px;
+}
+
+.yonler strong {
+  display: block;
+}
+
+.yonler .secili {
+  border-color: var(--murekkep);
+  background: var(--sari);
+}
+
+.takvim {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+}
+
+.takvim li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+}
+
+.takvim li > span:last-of-type {
+  color: var(--soluk);
+}
+
+.takvim i {
+  grid-column: 1 / -1;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--zemin);
+}
+
+.icindekiler {
+  list-style: none;
+}
+
+.icindekiler li {
+  padding: 9px 0;
+  border-bottom: 1.5px solid rgb(12 18 56 / 0.25);
+  font-weight: 500;
+}
+
+/* Okuma bölümü */
+.acikZemin {
+  padding-top: 80px;
+  background: var(--kutu);
+  color: var(--murekkep);
+}
+
+.yazi {
+  max-width: 860px;
+}
+
+.yazi h2 {
+  margin-bottom: 16px;
+}
+
+.yazi :is(p, ol, dl) {
+  max-width: 68ch;
+}
+
+.yazi :is(p, ol, dl) + h2,
+.yazi section + section {
+  margin-top: 64px;
+}
+
+.yazi ol {
+  padding-left: 1.4em;
+  list-style: decimal;
+}
+
+.yazi ol li {
+  padding: 4px 0 4px 6px;
+}
+
+.yazi dl > div {
+  padding: 18px 0;
+  border-top: 1.5px solid var(--cizgi);
+}
+
+.yazi dt {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.yazi dd {
+  margin-top: 4px;
+}
+
+.yazi dl + p {
+  margin-top: 24px;
+}
+
+/* Destek */
+.destekGiris {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px var(--kenar) 72px;
+}
+
+.destekGiris h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+.destekGiris p {
+  max-width: 56ch;
+  margin-top: 20px;
+}
+
+.sayfa .dugme {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 28px;
+  border-radius: 6px;
+  background: var(--sari);
+  color: var(--murekkep);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.sayfa .dugme:hover {
+  background: #fff;
+}
+
+.destekGiris .adres {
+  margin-top: 14px;
+  overflow-wrap: anywhere;
+}
+
+.altlik {
+  display: grid;
+  gap: 16px;
+  padding: 48px var(--kenar) 56px;
+  background: var(--murekkep);
+  font-size: 0.9375rem;
+  text-align: center;
+}
+
+.altlik nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+}
+
+.altlik p:last-child {
+  color: #b6c0f2;
+}
+
+@media (max-width: 900px) {
+  .sayfa {
+    padding-top: 88px;
+  }
+
+  .giris {
+    min-height: 0;
+    padding-bottom: 32px;
+  }
+
+  .kapak {
+    position: static;
+    width: calc(100% + 2 * var(--kenar));
+    max-width: none;
+    margin: 0 calc(-1 * var(--kenar));
+  }
+
+  .kagit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bolum {
+    padding-bottom: 72px;
+  }
+}
+
+@media (max-width: 560px) {
+  .sekme {
+    min-width: 92px;
+    margin-left: calc((var(--sira) - 1) * 17%);
+    padding: 8px 10px;
+    font-size: 0.9375rem;
+  }
+
+  .grafik {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .grafik svg {
+    max-width: 230px;
+    margin: 0 auto;
+  }
+}

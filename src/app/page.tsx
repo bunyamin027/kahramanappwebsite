@@ -34,6 +34,7 @@ export default async function Home() {
           &copy; {new Date().getFullYear()} Our App Studio. All rights reserved.
         </p>
         <div className="flex justify-center gap-6 text-sm text-white/40">
+          <Link href="/teknopark-proje" className="hover:text-white/80 transition-colors">Teknopark Proje</Link>
           <Link href="/privacy" className="hover:text-white/80 transition-colors">Privacy Policy</Link>
           <Link href="/terms" className="hover:text-white/80 transition-colors">Terms of Use (EULA)</Link>
         </div>
