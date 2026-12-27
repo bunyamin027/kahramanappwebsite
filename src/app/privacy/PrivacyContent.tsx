@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
+import TeknoparkProjeGizlilik from "./TeknoparkProjeGizlilik";
 
 export default function PrivacyContent() {
   const { lang } = useLanguage();
@@ -19,7 +20,13 @@ export default function PrivacyContent() {
         <h1 style={{ fontSize: '2.5rem', fontWeight: 'bold', marginBottom: '30px' }}>
           {isTr ? "Gizlilik Politikası" : "Privacy Policy"}
         </h1>
-        
+
+        <p style={{ marginBottom: '30px' }}>
+          <a href="#teknopark-proje" style={{ color: '#00f0ff' }}>
+            {isTr ? "Teknopark Proje uygulamasının gizlilik politikası" : "Privacy policy of the Teknopark Proje app (in Turkish)"}
+          </a>
+        </p>
+
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px', lineHeight: '1.7', color: 'rgba(255,255,255,0.8)' }}>
           <section>
             <h2 style={{ fontSize: '1.5rem', fontWeight: '600', color: '#fff', marginBottom: '10px' }}>
@@ -87,6 +94,8 @@ export default function PrivacyContent() {
                 : "If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us."}
             </p>
           </section>
+
+          <TeknoparkProjeGizlilik />
         </div>
       </div>
     </main>
