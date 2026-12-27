@@ -52,7 +52,7 @@ export default function TeknoparkProjeGizlilik() {
         <p style={{ marginTop: "8px" }}>Son güncelleme: 27 Aralık 2026</p>
         <p style={{ marginTop: "16px" }}>
           Teknopark Proje, iş fikrinizden teknopark başvuru projesi hazırlamanıza yardım eden bir
-          mobil uygulamadır. Veri sorumlusu: [VERİ SORUMLUSU]. İletişim:{" "}
+          mobil uygulamadır. İletişim:{" "}
           <a href={`mailto:${destek}`} style={baglanti}>
             {destek}
           </a>
@@ -144,7 +144,7 @@ export default function TeknoparkProjeGizlilik() {
           <Link href="/hesap-silme" style={baglanti}>
             kahramanapp.com/hesap-silme
           </Link>{" "}
-          sayfasındaki adımları izleyebilirsiniz. Satın alma kaydı adınız olmadan [SÜRE] saklanır.
+          sayfasındaki adımları izleyebilirsiniz. Satın alma kaydı adınız olmadan 30 gün saklanır.
         </p>
       </Bolum>
 
