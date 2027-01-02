@@ -5,8 +5,9 @@ import type { ReactNode } from "react";
 const destek = "kahramandev01@gmail.com";
 
 const hizmetler = [
-  ["Anthropic (Claude)", "Fikir analizi ve proje yazımı"],
+  ["Google Gemini", "Fikir analizi ve proje yazımı"],
   ["Google Analytics", "İzin verirseniz kullanım istatistikleri"],
+  ["Google Firebase", "Bildirimlerin telefonunuza ulaşması"],
   ["RevenueCat", "Satın almanın doğrulanması"],
   ["Apple App Store, Google Play", "Ödeme"],
   ["Render (sunucu, Almanya), Neon (veri tabanı)", "Bilgilerin saklanması"],
@@ -49,7 +50,7 @@ export default function TeknoparkProjeGizlilik() {
         <h2 style={{ fontSize: "1.8rem", fontWeight: 700, color: "#fff", lineHeight: 1.25 }}>
           Teknopark Proje gizlilik politikası
         </h2>
-        <p style={{ marginTop: "8px" }}>Son güncelleme: 27 Aralık 2026</p>
+        <p style={{ marginTop: "8px" }}>Son güncelleme: 2 Ocak 2027</p>
         <p style={{ marginTop: "16px" }}>
           Teknopark Proje, iş fikrinizden teknopark başvuru projesi hazırlamanıza yardım eden bir
           mobil uygulamadır. İletişim:{" "}
@@ -92,6 +93,21 @@ export default function TeknoparkProjeGizlilik() {
         </ul>
       </Bolum>
 
+      <Bolum baslik="Başvurunuzun takibi ve bildirimler">
+        <p>
+          İzin verirseniz seçtiğiniz teknoparkı, son giriş zamanınızı ve başvurunuzda hangi adımda
+          kaldığınızı, size destek olmak ve yarım kalan projenizi hatırlatmak için hesabınızla
+          birlikte görürüz. Yazdıklarınız bu kayda girmez. İzninizi Ayarlar ekranından geri
+          aldığınızda kayıt silinir.
+        </p>
+        <p style={{ marginTop: "12px" }}>
+          Telefonunuzda bildirimlere izin verirseniz bildirim adresinizi saklar, projenizin durumunu
+          bildiririz. Duyuru ve kampanya bildirimlerini yalnızca ayrıca izin verirseniz göndeririz.
+          Takip iznini de verdiyseniz bunları teknoparkınıza ve kaldığınız adıma göre seçebiliriz. Bu
+          izni Ayarlar ekranından geri alabilirsiniz.
+        </p>
+      </Bolum>
+
       <Bolum baslik="Ses">
         <p>
           Konuşmanız telefonunuzda yazıya çevrilir. Ses kaydınız bize veya başka bir hizmete
@@ -102,11 +118,16 @@ export default function TeknoparkProjeGizlilik() {
       <Bolum baslik="Yapay zekâ">
         <p>
           İzin verirseniz fikriniz, form cevaplarınız ve kararlarınız, projenizi hazırlamak için
-          yurt dışındaki Anthropic hizmetine (Claude) gönderilir. Firma, yetkili ve iş ortağı adı
-          ile iletişim, vergi ve sicil bilgileri gönderilmez. Bu bilgiler yazdığınız metinlerde
-          geçerse uygulama göndermeden önce gizler. İzninizi Ayarlar ekranından geri alabilirsiniz.
-          Anthropic verileri en fazla 30 gün saklar; kullanım kurallarına aykırı olduğu belirlenen
-          içeriği 2 yıla kadar, yasa gerektirirse daha uzun saklayabilir.
+          yurt dışındaki Google Gemini hizmetine gönderilir. Firma, yetkili ve iş ortağı adı ile
+          iletişim, vergi ve sicil bilgileri gönderilmez. Bu bilgiler yazdığınız metinlerde geçerse
+          uygulama göndermeden önce gizler. İzninizi Ayarlar ekranından geri alabilirsiniz.
+        </p>
+        <p style={{ marginTop: "12px" }}>
+          Google bu metinleri kendi ürünlerini ve yapay zekâ modellerini geliştirmek için
+          kullanabilir; görevlendirdiği kişiler metinleri okuyabilir. Google, bunu yapmadan önce
+          metinlerin hesabımızla bağını kaldırdığını belirtiyor. Hesabınızı silseniz de Google’a daha
+          önce gönderilmiş metinleri geri alamayız. Bu yüzden gizli kalması gereken bilgileri
+          yazmayın.
         </p>
       </Bolum>
 
