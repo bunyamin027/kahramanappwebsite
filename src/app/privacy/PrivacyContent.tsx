@@ -178,7 +178,7 @@ export default function PrivacyContent() {
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '28px', lineHeight: '1.7', color: 'rgba(255,255,255,0.8)' }}>
           <div>
-            <p>{isTr ? "Son güncelleme: 27 Aralık 2026" : "Last updated: December 27, 2026"}</p>
+            <p>{isTr ? "Son güncelleme: 2 Ocak 2027" : "Last updated: January 2, 2027"}</p>
             <p style={{ marginTop: "16px" }}>
               {isTr
                 ? "Bu politika Kahramanapp’in bütün mobil uygulamaları ve bu web sitesi için geçerlidir. Önce ortak kurallar, ardından her uygulamanın kendi bilgileri yer alır. İkisi farklıysa uygulamanın kendi başlığı geçerlidir."
