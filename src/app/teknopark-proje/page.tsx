@@ -237,7 +237,6 @@ export default function TeknoparkProje() {
               <li>Ticarileşme potansiyeli, hedefler ve sonuçlar</li>
               <li>İş planı, iş paketleri ve takvim</li>
               <li>Personel ve bütçe</li>
-              <li>Kaynaklı rakip, pazar ve yayın araştırması</li>
               <li>Ayrı dosyada komisyonun sorabileceği 10 soru ve cevabı</li>
             </ul>
           </Yaprak>
